@@ -19,7 +19,7 @@ export default defineNuxtConfig({
   },
 
   // CSS global
-  css: ["~/assets/css/main.css"],
+  css: ["~~/assets/css/main.css"],
 
   // Vercel-ready
   nitro: {
